@@ -1,4 +1,4 @@
-export const newsReviewedOn = "2026-11-27";
+export const newsReviewedOn = "2026-12-01";
 
 export type NewsCategory = "Tours" | "Releases" | "Screen & Stage" | "Remembering";
 export type NewsItem = {
@@ -28,6 +28,135 @@ export type NewsItem = {
 // Original editorial summaries. Dates refer to the linked announcement,
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
+{
+  "id": "bonnie-raitt-bruce-hornsby-tide-will-rise-2027",
+  "artist": "Bonnie Raitt & Bruce Hornsby",
+  "category": "Tours",
+  "announcedOn": "2026-11-30",
+  "title": "Bonnie Raitt teams with Bruce Hornsby for 16-date summer tour",
+  "summary": "Bonnie Raitt and her band will tour with special guests Bruce Hornsby & The Noisemakers in summer 2027. Announced November 30, The Tide Will Rise tour includes 16 concerts from June 3 in Rochester, New York, through July 3 in Shelburne, Vermont.\n\nThe itinerary includes two nights at New York’s Beacon Theatre and two at Wolf Trap in Vienna, Virginia. Other stops include Philadelphia, Boston, Bangor and Holmdel, New Jersey.\n\nFan presales for most concerts begin December 1 at 10 a.m. Eastern, followed by general sales December 4 at 10 a.m. Eastern. There are exceptions: the Selbyville concert goes on sale December 11, while the two Wolf Trap dates go on sale February 26, 2027, all at 10 a.m. Eastern. Raitt’s official tour page links to each show’s ticket information.\n\nThe tour renews a long musical partnership. Hornsby played on Raitt’s 1991 recording “I Can’t Make You Love Me.” Raitt sang on his 1993 song “The Tide Will Rise,” which gives the tour its name, and appears on “Ecstatic” from his 2026 album Indigo Park.\n\nRaitt has said she plans to perform songs with Hornsby at the end of the show.",
+  "photo": {
+    "src": "/images/news/bonnie-raitt-2004.jpg",
+    "width": 694,
+    "height": 969,
+    "alt": "Bonnie Raitt playing electric guitar onstage",
+    "caption": "Bonnie Raitt at the New Orleans Jazz & Heritage Festival, April 23, 2004. Archive photograph.",
+    "credit": "Masahiro Sumori",
+    "url": "https://commons.wikimedia.org/wiki/File:BonnieRaitt2004.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "companionPhoto": {
+    "src": "/images/news/bruce-hornsby-2012.jpg",
+    "width": 2048,
+    "height": 1152,
+    "alt": "Bruce Hornsby singing and playing piano at the Wanee Festival",
+    "caption": "Bruce Hornsby at the Wanee Festival in 2012. Archive photograph.",
+    "credit": "Mark Johnson",
+    "url": "https://commons.wikimedia.org/wiki/File:Bruce_Hornsby_at_the_Wanee_Festival_in_2012_(1).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-06-03",
+      "city": "Rochester, NY",
+      "venue": "Kodak Center"
+    },
+    {
+      "date": "2027-06-04",
+      "city": "Verona, NY",
+      "venue": "Turning Stone Resort Casino"
+    },
+    {
+      "date": "2027-06-06",
+      "city": "Hershey, PA",
+      "venue": "Hershey Theatre"
+    },
+    {
+      "date": "2027-06-08",
+      "city": "New York, NY",
+      "venue": "Beacon Theatre"
+    },
+    {
+      "date": "2027-06-09",
+      "city": "New York, NY",
+      "venue": "Beacon Theatre"
+    },
+    {
+      "date": "2027-06-12",
+      "city": "Vienna, VA",
+      "venue": "Wolf Trap"
+    },
+    {
+      "date": "2027-06-13",
+      "city": "Vienna, VA",
+      "venue": "Wolf Trap"
+    },
+    {
+      "date": "2027-06-16",
+      "city": "Selbyville, DE",
+      "venue": "Freeman Arts Pavilion"
+    },
+    {
+      "date": "2027-06-18",
+      "city": "Bethel, NY",
+      "venue": "Bethel Woods Center for the Arts"
+    },
+    {
+      "date": "2027-06-19",
+      "city": "Holmdel, NJ",
+      "venue": "PNC Bank Arts Center"
+    },
+    {
+      "date": "2027-06-22",
+      "city": "Philadelphia, PA",
+      "venue": "The Met Philadelphia"
+    },
+    {
+      "date": "2027-06-24",
+      "city": "Bridgeport, CT",
+      "venue": "Hartford HealthCare Amphitheater"
+    },
+    {
+      "date": "2027-06-27",
+      "city": "Gilford, NH",
+      "venue": "BankNH Pavilion"
+    },
+    {
+      "date": "2027-06-30",
+      "city": "Boston, MA",
+      "venue": "Leader Bank Pavilion"
+    },
+    {
+      "date": "2027-07-02",
+      "city": "Bangor, ME",
+      "venue": "Maine Savings Amphitheater"
+    },
+    {
+      "date": "2027-07-03",
+      "city": "Shelburne, VT",
+      "venue": "Ben & Jerry’s Concerts on the Green at Shelburne Museum"
+    }
+  ],
+  "tourHeading": "The Tide Will Rise · 2027 concert schedule",
+  "tourUrl": "https://www.bonnieraitt.com/tour/",
+  "tourCheckedOn": "December 1, 2026",
+  "source": {
+    "name": "Bonnie Raitt · Official tour dates and ticket information",
+    "url": "https://www.bonnieraitt.com/tour/"
+  },
+  "references": [
+    {
+      "name": "JamBase · November 30 tour announcement",
+      "url": "https://www.jambase.com/article/bonnie-raitt-bruce-hornsby-tour-dates-2027"
+    },
+    {
+      "name": "Ultimate Classic Rock · Collaboration history and itinerary",
+      "url": "https://ultimateclassicrock.com/bonnie-raitt-bruce-hornsby-tour-dates-2027/"
+    }
+  ]
+},
 {
   "id": "peter-gabriel-oi-release-2026",
   "artist": "Peter Gabriel",
