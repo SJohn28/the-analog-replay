@@ -1,4 +1,4 @@
-export const newsReviewedOn = "2026-12-01";
+export const newsReviewedOn = "2026-12-04";
 
 export type NewsCategory = "Tours" | "Releases" | "Screen & Stage" | "Remembering";
 export type NewsItem = {
@@ -28,6 +28,67 @@ export type NewsItem = {
 // Original editorial summaries. Dates refer to the linked announcement,
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
+{
+  "id": "mastodon-supernaut-ozzy-tribute-2026",
+  "artist": "Mastodon",
+  "category": "Releases",
+  "announcedOn": "2026-12-03",
+  "dateLabel": "Released",
+  "title": "Mastodon honor Ozzy Osbourne with a studio recording of “Supernaut”",
+  "summary": "Mastodon released a studio cover of Black Sabbath’s “Supernaut” on December 3, 2026, marking what would have been Ozzy Osbourne’s 78th birthday. The digital single is issued through Loma Vista Recordings.\n\nThe song originally appeared on Black Sabbath’s 1972 album Vol. 4. Mastodon performed their version at Back to the Beginning, the farewell concert for Osbourne and Black Sabbath at Villa Park in Birmingham on July 5, 2025. Osbourne died on July 22, aged 76.\n\nThe new release is a studio recording rather than the live performance from the farewell show. A visualizer accompanies it, and Mastodon’s official store also lists a seven-inch vinyl edition. Fans can hear the single through streaming services and check the band’s store for physical availability.",
+  "photo": {
+    "src": "/images/news/ozzy-2007.jpg",
+    "width": 1400,
+    "height": 1047,
+    "alt": "Ozzy Osbourne singing on a concert stage with his band behind him",
+    "caption": "Ozzy Osbourne performing in Spain in 2007. Archive photograph of the artist honored by Mastodon; resized for display.",
+    "credit": "joxeankoret",
+    "url": "https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source": {
+    "name": "Classic Rock · December 3 release report",
+    "url": "https://www.loudersound.com/news/mastodon-stream-black-sabbath-supernaut-studio-cover-2026"
+  },
+  "references": [
+    {
+      "name": "Apple Music · Release date and single",
+      "url": "https://music.apple.com/us/album/supernaut-single/6836443879"
+    },
+    {
+      "name": "Mastodon · Official seven-inch release",
+      "url": "https://shop.mastodonrocks.com/products/supernaut"
+    },
+    {
+      "name": "Mastodon · Official visualizer",
+      "url": "https://www.youtube.com/watch?v=mOtX8muBWZ0"
+    }
+  ]
+},
+{
+  "id": "toto-canada-us-anniversary-2027",
+  "artist": "Toto",
+  "category": "Tours",
+  "announcedOn": "2026-12-01",
+  "title": "Toto announce 19 Canadian and U.S. concerts for their 50th-anniversary tour",
+  "summary": "Toto have announced 19 concerts in Canada and the United States as part of their 2027 50th-anniversary celebration. The run opens April 10 in Enoch, Alberta, and ends May 5 in Port Chester, New York.\n\nThe December 1 announcement includes Canadian stops in Calgary, Saskatoon, Winnipeg, Thunder Bay, Windsor, Niagara Falls, Ottawa and Montreal. U.S. appearances include Uncasville, Bethlehem, Atlantic City, Williamsport and Huntington, alongside shows in North Dakota, Minnesota and Indiana.\n\nTickets go on general sale December 4, 2026, at 10 a.m. local time. The official announcement provides the full itinerary and ticket information.\n\nGuitarist Steve Lukather and singer Joseph Williams lead the current lineup, joined by Warren Ham, John Pierce, Keith Carlock, Dennis Atlas and Rai Thistlethwayte. The anniversary touring begins in Asia in March, before the North American run, with Europe following during the summer.",
+  "photo": {
+    "src": "/images/news/toto-2012.jpg",
+    "width": 2946,
+    "height": 1403,
+    "alt": "Members of Toto posed together in a 2012 group photograph",
+    "caption": "Toto in a 2012 archive photograph, showing an earlier lineup rather than the full 2027 touring band. Cropped Wikimedia version.",
+    "credit": "MEP Entertainment AB",
+    "url": "https://commons.wikimedia.org/wiki/File:Toto_core_members.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "source": {
+    "name": "Toto · December 1 official announcement and full schedule",
+    "url": "https://totoofficial.com/2026/12/toto-announces-plan-to-tour-canada-in-april-2027/"
+  }
+},
 {
   "id": "bonnie-raitt-bruce-hornsby-tide-will-rise-2027",
   "artist": "Bonnie Raitt & Bruce Hornsby",
