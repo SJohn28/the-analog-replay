@@ -29,6 +29,60 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "eagles-sphere-march-2027",
+  "artist": "Eagles",
+  "category": "Tours",
+  "announcedOn": "2026-11-30",
+  "title": "Eagles add two March 2027 shows at Sphere",
+  "summary": "The Eagles have added Friday, March 26, and Saturday, March 27, 2027, to their Sphere residency in Las Vegas. Both concerts begin at 8:30 p.m. Las Vegas time, according to Ticketmaster’s event listings.\n\nThe band’s November 30 announcement brings the residency to 76 scheduled shows. The Eagles say the run passed one million tickets sold at the November 14 performance, becoming the first residency at Sphere to reach that milestone. The residency began in September 2024.\n\nArtist presale begins Wednesday, December 9, at 10 a.m. Pacific, or 1 p.m. Eastern. Fans can register through the Eagles’ official website. General ticket sales begin Friday, December 11, at the same time.\n\nThe two new March dates follow the previously announced December 2026 and January 2027 concerts. Tickets for each March show are listed separately on Ticketmaster; links appear below.",
+  "photo": {
+    "src": "/images/news/eagles-2008.jpg",
+    "width": 1000,
+    "height": 667,
+    "alt": "The Eagles performing onstage with guitars during their 2008 tour",
+    "caption": "The Eagles on their Long Road Out of Eden tour in 2008, including Glenn Frey. Archive photo; not the current Sphere lineup.",
+    "credit": "Steve Alexander",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Eagles_in_performance,_2008.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "tourHeading": "New Sphere concerts · 2027",
+  "tourCheckedOn": "December 4, 2026",
+  "tourUrl": "https://eagles.com/",
+  "tourDates": [
+    {
+      "date": "2027-03-26",
+      "dateLabel": "Fri, Mar 26, 2027 · 8:30 p.m.",
+      "city": "Las Vegas, NV",
+      "venue": "Sphere · local show time"
+    },
+    {
+      "date": "2027-03-27",
+      "dateLabel": "Sat, Mar 27, 2027 · 8:30 p.m.",
+      "city": "Las Vegas, NV",
+      "venue": "Sphere · local show time"
+    }
+  ],
+  "source": {
+    "name": "Eagles · November 30 band announcement",
+    "url": "https://eagles.com/blogs/news/eagles-live-in-concert-at-sphere-5"
+  },
+  "references": [
+    {
+      "name": "Eagles · Artist presale registration",
+      "url": "https://eagles.com/"
+    },
+    {
+      "name": "Ticketmaster · March 26, 2027",
+      "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-03-26-2027/event/1700654C9E598994"
+    },
+    {
+      "name": "Ticketmaster · March 27, 2027",
+      "url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-03-27-2027/event/1700654C9E6089A2"
+    }
+  ]
+},
+{
   "id": "mastodon-supernaut-ozzy-tribute-2026",
   "artist": "Mastodon",
   "category": "Releases",
