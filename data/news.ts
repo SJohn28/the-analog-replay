@@ -1,4 +1,4 @@
-export const newsReviewedOn = "2026-12-04";
+export const newsReviewedOn = "2026-12-06";
 
 export type NewsCategory = "Tours" | "Releases" | "Screen & Stage" | "Remembering";
 export type NewsItem = {
@@ -28,6 +28,36 @@ export type NewsItem = {
 // Original editorial summaries. Dates refer to the linked announcement,
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
+{
+  "id": "rem-stipe-buck-swan-swan-h-athens-2026",
+  "artist": "R.E.M.",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-05",
+  "dateLabel": "Reported",
+  "title": "Michael Stipe and Peter Buck reunite for “Swan Swan H” in Athens",
+  "summary": "Michael Stipe and Peter Buck performed R.E.M.’s “Swan Swan H” together at the 40 Watt Club in Athens, Georgia, on December 4, 2026. The appearance was part of an event celebrating a 40th-anniversary restoration of the music documentary Athens, GA: Inside/Out.\n\nAccording to Stereogum’s December 5 report, Stipe had not sung the song live since 2005. “Swan Swan H” appeared on R.E.M.’s 1986 album Lifes Rich Pageant, and the group also performed an acoustic version in the documentary.\n\nBuck also joined a tribute to Flat Duo Jets’ Dexter Romweber that night, playing the Everly Brothers’ “All I Have to Do Is Dream,” another song R.E.M. covered in Inside/Out.\n\nThe Stipe-and-Buck appearance follows occasional performances involving different combinations of R.E.M.’s members since the band ended in 2011. All four founding members performed at their Songwriters Hall of Fame induction in 2024.\n\nThis was a special appearance by Stipe and Buck. The reports do not announce a full-band reunion or a new R.E.M. tour. Performance videos are linked in Stereogum’s coverage below.",
+  "photo": {
+    "src": "/images/news/rem-stipe-buck-1985.jpg",
+    "width": 1280,
+    "height": 825,
+    "alt": "Michael Stipe singing beside guitarist Peter Buck during an R.E.M. concert",
+    "caption": "Michael Stipe, left, and Peter Buck in Ghent, Belgium, on R.E.M.’s 1985 tour. Archive photograph, not the December 2026 appearance. Resized Wikimedia version.",
+    "credit": "Yves Lorson",
+    "url": "https://commons.wikimedia.org/wiki/File:R.E.M.,_Belgium,_1985.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source": {
+    "name": "Stereogum · December 5 report and performance footage",
+    "url": "https://stereogum.com/2526453/r-e-m-s-michael-stipe-peter-buck-play-swan-swan-h-for-the-first-time-in-21-years/news"
+  },
+  "references": [
+    {
+      "name": "NME · December 5 performance report",
+      "url": "https://www.nme.com/news/music/watch-r-e-m-s-michael-stipe-and-peter-buck-reunite-to-perform-swan-swan-h-for-first-time-in-21-years-3977854"
+    }
+  ]
+},
 {
   "id": "eagles-sphere-march-2027",
   "artist": "Eagles",
