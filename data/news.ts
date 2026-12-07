@@ -1,4 +1,4 @@
-export const newsReviewedOn = "2026-12-06";
+export const newsReviewedOn = "2026-12-07";
 
 export type NewsCategory = "Tours" | "Releases" | "Screen & Stage" | "Remembering";
 export type NewsItem = {
@@ -28,6 +28,74 @@ export type NewsItem = {
 // Original editorial summaries. Dates refer to the linked announcement,
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
+{
+  "id": "ozzy-mama-coming-home-final-video-2026",
+  "artist": "Ozzy Osbourne",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-03",
+  "dateLabel": "Released",
+  "title": "Ozzy Osbourne’s final “Mama, I’m Coming Home” performance gets official video release",
+  "summary": "An official performance video of Ozzy Osbourne singing “Mama, I’m Coming Home” at his farewell concert was released on December 3, 2026, on what would have been his 78th birthday. The live audio is also available digitally.\n\nThe footage comes from Back to the Beginning, held at Villa Park in Birmingham on July 5, 2025. That concert marked Osbourne’s final appearance both as a solo performer and with Black Sabbath. He died 17 days later, on July 22, aged 76.\n\n“Mama, I’m Coming Home” originally appeared on Osbourne’s 1991 album No More Tears. Osbourne, Zakk Wylde and Lemmy Kilmister share the songwriting credit.\n\nThe new clip previews the December 11, 2026, home release of the Back to the Beginning concert film and live soundtrack. Fans can watch the official performance through the video link below.",
+  "photo": {
+    "src": "/images/news/ozzy-2007.jpg",
+    "width": 1400,
+    "height": 1047,
+    "alt": "Ozzy Osbourne singing on a concert stage with his band behind him",
+    "caption": "Ozzy Osbourne performing in Spain in 2007. Archive photograph, not his July 2025 farewell concert. Resized for display.",
+    "credit": "joxeankoret",
+    "url": "https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source": {
+    "name": "Universal Music · Official video-release announcement",
+    "url": "https://www.universal-music.co.jp/black-sabbath/news/2026-12-04-3/"
+  },
+  "references": [
+    {
+      "name": "Watch · Official Mama, I’m Coming Home performance",
+      "url": "https://www.youtube.com/watch?v=FuGcyzQrLN4"
+    },
+    {
+      "name": "Blabbermouth · Audio, credits and December 11 release",
+      "url": "https://blabbermouth.net/news/watch-ozzy-osbournes-emotional-mama-im-coming-home-performance-from-final-back-to-the-beginning-concert"
+    }
+  ]
+},
+{
+  "id": "pink-floyd-dogs-early-rough-mix-2026",
+  "artist": "Pink Floyd",
+  "category": "Releases",
+  "announcedOn": "2026-12-03",
+  "dateLabel": "Released",
+  "title": "Pink Floyd release unheard early “Dogs” mix ahead of Animals 50",
+  "summary": "Pink Floyd released “Dogs (Early Version Rough Mix)” on December 3, 2026, offering another preview of the Animals 50 anniversary collection due January 22, 2027. The previously unheard recording is accompanied by an official visualizer.\n\nThe release date marks 50 years since the inflatable pig known as Algie broke free above Battersea Power Station during the photo shoot for the Animals artwork on December 3, 1976.\n\nThe visualizer draws on the Animals era. It was created by Dilly Gent and Justin Daashuur Hopkins in collaboration with photographer and Sony Music creative director Josh Cheuse.\n\nAnimals 50 brings together the original album, James Guthrie’s 2018 remix and archive recordings. Its rarities include early versions of “Dogs” and “Sheep,” while the deluxe and digital editions include a May 1977 Oakland concert recording.\n\nThe new “Dogs” release gives listeners an early recording to compare with the version released on Animals in 1977. Watch the official visualizer through the link below.",
+  "photo": {
+    "src": "/images/news/battersea-2006.jpg",
+    "width": 2532,
+    "height": 1685,
+    "alt": "Battersea Power Station illuminated at night beside the River Thames",
+    "caption": "Battersea Power Station in London, March 11, 2006. The building appears on Pink Floyd’s Animals cover. Archive photograph, not the 1976 photo shoot.",
+    "credit": "CGP Grey · www.cgpgrey.com",
+    "url": "https://commons.wikimedia.org/wiki/File:Battersea_Power_Station_at_Night_4888761268.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source": {
+    "name": "Classic Rock · December 3 release report",
+    "url": "https://www.loudersound.com/music/albums/pink-floyd-animals-50-dogs-inflatable-pig-algie"
+  },
+  "references": [
+    {
+      "name": "Watch · Pink Floyd’s official Dogs visualizer",
+      "url": "https://www.youtube.com/watch?v=V3fZoj_OO9I"
+    },
+    {
+      "name": "Pink Floyd · Animals 50 collection",
+      "url": "https://www.pinkfloyd.com/pink-floyd-announce-animals-50/"
+    }
+  ]
+},
 {
   "id": "rem-stipe-buck-swan-swan-h-athens-2026",
   "artist": "R.E.M.",
