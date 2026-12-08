@@ -29,6 +29,120 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "chicago-styx-windy-cities-2027",
+  "artist": "Chicago & Styx",
+  "category": "Tours",
+  "announcedOn": "2026-12-07",
+  "title": "Chicago and Styx announce 2027 Windy Cities encore tour",
+  "summary": "Chicago and Styx announced 13 co-headlining U.S. concerts on December 7, 2026, extending their Windy Cities Tour into summer 2027. The new run opens July 13 at Maine Savings Amphitheater in Bangor, Maine, and ends August 5 at Ariat Arena in Fort Worth, Texas.\n\nThe two bands first toured together as co-headliners in 2026. The 2027 itinerary includes stops in New York, Connecticut, Pennsylvania, Michigan, Minnesota, New Jersey, Virginia, Tennessee and Arkansas. The complete announced schedule is listed below.\n\nArtist presales and VIP-package sales begin Tuesday, December 8, at 10 a.m. local venue time. Additional presales follow during the week, with general ticket sales starting Friday, December 11, at 10 a.m. local venue time. Ticket links are available through Chicago’s official tour page.",
+  "photo": {
+    "src": "/images/news/styx-2017.jpg",
+    "width": 2048,
+    "height": 1324,
+    "alt": "Styx performing together on stage in Cedar Park, Texas",
+    "caption": "Styx at the HEB Center in Cedar Park, Texas, July 31, 2017. Archive photograph; lineup shown is from 2017.",
+    "credit": "Ralph Arvesen",
+    "url": "https://commons.wikimedia.org/wiki/File:Styx_2017.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "companionPhoto": {
+    "src": "/images/news/chicago-robert-lamm-2007.jpg",
+    "width": 1024,
+    "height": 844,
+    "alt": "Chicago keyboardist Robert Lamm performing live",
+    "caption": "Chicago keyboardist Robert Lamm in an archive concert photograph dated May 24, 2007.",
+    "credit": "minds-eye",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicago_band.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-07-13",
+      "city": "Bangor, ME",
+      "venue": "Maine Savings Amphitheater"
+    },
+    {
+      "date": "2027-07-15",
+      "city": "Bethel, NY",
+      "venue": "Bethel Woods Center for the Arts"
+    },
+    {
+      "date": "2027-07-16",
+      "city": "Uncasville, CT",
+      "venue": "Mohegan Sun Arena"
+    },
+    {
+      "date": "2027-07-18",
+      "city": "Hershey, PA",
+      "venue": "GIANT Center"
+    },
+    {
+      "date": "2027-07-20",
+      "city": "Darien Center, NY",
+      "venue": "Darien Lake Amphitheater"
+    },
+    {
+      "date": "2027-07-21",
+      "city": "Clarkston, MI",
+      "venue": "Pine Knob Music Theatre"
+    },
+    {
+      "date": "2027-07-23",
+      "city": "Shakopee, MN",
+      "venue": "Mystic Lake Amphitheater"
+    },
+    {
+      "date": "2027-07-29",
+      "city": "Syracuse, NY",
+      "venue": "Empower FCU Amphitheater"
+    },
+    {
+      "date": "2027-07-30",
+      "city": "Holmdel, NJ",
+      "venue": "PNC Bank Arts Center"
+    },
+    {
+      "date": "2027-07-31",
+      "city": "Virginia Beach, VA",
+      "venue": "Veterans United Home Loans Amphitheater"
+    },
+    {
+      "date": "2027-08-02",
+      "city": "Franklin, TN",
+      "venue": "FirstBank Amphitheater"
+    },
+    {
+      "date": "2027-08-04",
+      "city": "Rogers, AR",
+      "venue": "Walmart AMP"
+    },
+    {
+      "date": "2027-08-05",
+      "city": "Fort Worth, TX",
+      "venue": "Ariat Arena"
+    }
+  ],
+  "tourHeading": "2027 Windy Cities Tour dates",
+  "tourUrl": "https://chicagotheband.com/tour/",
+  "tourCheckedOn": "2026-12-08",
+  "source": {
+    "name": "Chicago · Official tour announcement",
+    "url": "https://chicagotheband.com/news/chicago-styx-reunite-the-windy-cities-encore/"
+  },
+  "references": [
+    {
+      "name": "Chicago · Official itinerary and ticket links",
+      "url": "https://chicagotheband.com/tour/"
+    },
+    {
+      "name": "JamBase · December 7 tour report",
+      "url": "https://www.jambase.com/article/chicago-styx-windy-cities-tour-dates-2027"
+    }
+  ]
+},
+{
   "id": "ozzy-mama-coming-home-final-video-2026",
   "artist": "Ozzy Osbourne",
   "category": "Screen & Stage",
