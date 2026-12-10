@@ -29,6 +29,183 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "skynyrd-foreigner-double-trouble-2027",
+  "artist": "Lynyrd Skynyrd & Foreigner",
+  "category": "Tours",
+  "announcedOn": "2026-12-08",
+  "title": "Lynyrd Skynyrd and Foreigner announce 2027 Double Trouble Double Vision tour",
+  "summary": "Lynyrd Skynyrd and Foreigner announced a new 16-city U.S. leg of their co-headlining Double Trouble Double Vision Tour on December 8, 2026. The run begins August 20, 2027, in Syracuse, New York, and ends September 25 in Ridgefield, Washington.\n\nThe bands previously took the tour to 19 North American cities in summer 2026. Johnny Van Zant noted that 2027 marks his 40th year as Lynyrd Skynyrd’s frontman.\n\nSix Gun Sally open the first six concerts, August 20–29. Whale join the remaining dates, September 3–25. The complete announced itinerary appears below, with the support act identified for each show.\n\nPresales began December 9, with artist presales starting at 10 a.m. local venue time. General ticket sales begin Friday, December 11, at 10 a.m. local venue time through the bands’ official websites.",
+  "photo": {
+    "src": "/images/news/skynyrd-2019.jpg",
+    "width": 4000,
+    "height": 2670,
+    "alt": "Lynyrd Skynyrd performing at Hellfest in 2019",
+    "caption": "Lynyrd Skynyrd at Hellfest, June 23, 2019. Archive photograph; the lineup shown is from 2019.",
+    "credit": "Selbymay",
+    "url": "https://commons.wikimedia.org/wiki/File:Hellfest2019LynyrdSkynyrd_07.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-08-20",
+      "city": "Syracuse, NY",
+      "venue": "Empower Federal Credit Union Amphitheater at Lakeview · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-08-21",
+      "city": "Darien Center, NY",
+      "venue": "Darien Lake Amphitheater · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-08-22",
+      "city": "Cuyahoga Falls, OH",
+      "venue": "Blossom Music Center · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-08-27",
+      "city": "Burgettstown, PA",
+      "venue": "The Pavilion at Star Lake · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-08-28",
+      "city": "Virginia Beach, VA",
+      "venue": "Veterans United Home Loans Amphitheater · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-08-29",
+      "city": "Raleigh, NC",
+      "venue": "Coastal Credit Union Music Park at Walnut Creek · Support: Six Gun Sally"
+    },
+    {
+      "date": "2027-09-03",
+      "city": "Franklin, TN",
+      "venue": "FirstBank Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-04",
+      "city": "Orange Beach, AL",
+      "venue": "The Wharf Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-05",
+      "city": "Birmingham, AL",
+      "venue": "Coca-Cola Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-09",
+      "city": "Fort Worth, TX",
+      "venue": "Ariat Arena · Support: Whale"
+    },
+    {
+      "date": "2027-09-10",
+      "city": "Brandon, MS",
+      "venue": "Brandon Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-16",
+      "city": "Long Beach, CA",
+      "venue": "F&M Bank Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-17",
+      "city": "Wheatland, CA",
+      "venue": "Toyota Amphitheatre · Support: Whale"
+    },
+    {
+      "date": "2027-09-19",
+      "city": "Mountain View, CA",
+      "venue": "Shoreline Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-24",
+      "city": "Bend, OR",
+      "venue": "Hayden Homes Amphitheater · Support: Whale"
+    },
+    {
+      "date": "2027-09-25",
+      "city": "Ridgefield, WA",
+      "venue": "Cascades Amphitheater · Support: Whale"
+    }
+  ],
+  "tourHeading": "2027 tour dates and opening acts",
+  "tourCheckedOn": "2026-12-10",
+  "tourUrl": "https://www.lynyrdskynyrd.com/",
+  "source": {
+    "name": "Live Nation · Official December 8 announcement",
+    "url": "https://news.livenationentertainment.com/news/lynyrd-skynyrd-and-foreigner-to-join-forces-again-in-2027-for-co-headline-double-trouble-double-vision-tour"
+  },
+  "references": [
+    {
+      "name": "Foreigner · Official tour and tickets",
+      "url": "https://www.foreigneronline.com/"
+    }
+  ]
+},
+{
+  "id": "who-teenage-cancer-trust-2027",
+  "artist": "The Who",
+  "category": "Tours",
+  "announcedOn": "2026-12-08",
+  "title": "The Who announce two Royal Albert Hall shows for Teenage Cancer Trust",
+  "summary": "The Who will perform at London’s Royal Albert Hall on March 17 and 19, 2027, as part of the annual Teenage Cancer Trust concert series. The dates were announced December 8, 2026, with special guests still to be named.\n\nGarbage singer Shirley Manson is curating the March 15–21 series, succeeding The Cure’s Robert Smith. Garbage will perform with a full orchestra on March 20, joined by Jehnny Beth. Other announced performers include The Breeders, Kate Nash, Peaches and Nova Twins. The March 15 headliner remains unannounced.\n\nRoger Daltrey helped launch the Royal Albert Hall charity concerts in 2000. The events raise money for specialist care and support for teenagers and young adults with cancer.\n\nTickets go on sale Friday, December 11, at 11 a.m. GMT, which is 6 a.m. Eastern. Official sellers include the Royal Albert Hall, Ticketmaster and Gigs and Tours. The complete week’s announced schedule is below.",
+  "photo": {
+    "src": "/images/news/the-who-2020.jpg",
+    "width": 1600,
+    "height": 898,
+    "alt": "Pete Townshend playing an acoustic guitar under blue stage lighting",
+    "caption": "Pete Townshend performing on February 14, 2020. Archive photograph, not a 2027 charity concert. Resized for display.",
+    "credit": "Raph_PH",
+    "url": "https://commons.wikimedia.org/wiki/File:WhoPryzm140220_(49647757532).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "tourHeading": "Teenage Cancer Trust 2027 concert week",
+  "tourDates": [
+    {
+      "date": "2027-03-15",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · Headliner to be announced"
+    },
+    {
+      "date": "2027-03-16",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · A Night of Comedy"
+    },
+    {
+      "date": "2027-03-17",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · The Who + special guests"
+    },
+    {
+      "date": "2027-03-18",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · The Breeders + Kate Nash"
+    },
+    {
+      "date": "2027-03-19",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · The Who + special guests"
+    },
+    {
+      "date": "2027-03-20",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · Garbage + orchestra + Jehnny Beth"
+    },
+    {
+      "date": "2027-03-21",
+      "city": "London, UK",
+      "venue": "Royal Albert Hall · Peaches + Nova Twins"
+    }
+  ],
+  "tourUrl": "https://www.teenagecancertrust.org/events/music-and-entertainment/teenage-cancer-trust-concert-royal-albert-hall",
+  "tourCheckedOn": "2026-12-10",
+  "source": {
+    "name": "The Who · Official December 8 announcement",
+    "url": "https://www.thewho.com/teenage-cancer-trust-announce-their-2027-shows/"
+  }
+},
+{
   "id": "chicago-styx-windy-cities-2027",
   "artist": "Chicago & Styx",
   "category": "Tours",
