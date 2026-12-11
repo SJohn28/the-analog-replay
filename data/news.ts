@@ -29,6 +29,43 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "journey-deen-castronovo-departure-2026",
+  "artist": "Journey",
+  "category": "Tours",
+  "announcedOn": "2026-12-09",
+  "title": "Deen Castronovo leaves Journey to focus on himself and his family",
+  "summary": "Deen Castronovo announced on December 9, 2026, that he is stepping down as Journey’s drummer. In a message to fans, he said he had made the decision after careful consideration and wanted to focus on himself and his family.\n\nThe announcement follows his November absence from the band’s Final Frontier tour for personal health matters. Steve Murphy filled in on drums for the remaining November concerts. Castronovo initially hoped to return, but his December statement confirms that he is leaving the band.\n\nCastronovo first joined Journey in 1998, remained until 2015 and returned in 2021. Alongside his drumming, he contributed lead and backing vocals during the band’s concerts.\n\nIn his farewell message, he thanked fans for their support and his bandmates for their years together. He also indicated that music would remain part of his life, without announcing a new project.\n\nNo permanent replacement had been announced in the December 9 reports. Murphy’s role covering the tour dates should not be read as confirmation that he has become Journey’s permanent drummer.",
+  "photo": {
+    "src": "/images/news/deen-castronovo-2018.png",
+    "width": 608,
+    "height": 1080,
+    "alt": "Deen Castronovo in a 2018 archive video still",
+    "caption": "Deen Castronovo in a 2018 video still from his time with The Dead Daisies. Archive image, not a 2026 Journey performance.",
+    "credit": "Tommy-Orange",
+    "url": "https://commons.wikimedia.org/wiki/File:Deen_Castronovo_2018.png",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "source": {
+    "name": "Loudwire · December 9 departure report",
+    "url": "https://loudwire.com/deen-castronovo-leaves-journey/"
+  },
+  "references": [
+    {
+      "name": "Deen Castronovo · Original departure statement",
+      "url": "https://www.instagram.com/p/DguwSePGqY9/"
+    },
+    {
+      "name": "JamBase · Statement and tour timeline",
+      "url": "https://www.jambase.com/article/journey-deen-castronovo-departs"
+    },
+    {
+      "name": "Photo source · Tommy-Orange original video",
+      "url": "https://www.youtube.com/watch?v=YSn-WgDl89Q"
+    }
+  ]
+},
+{
   "id": "skynyrd-foreigner-double-trouble-2027",
   "artist": "Lynyrd Skynyrd & Foreigner",
   "category": "Tours",
