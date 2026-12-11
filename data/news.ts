@@ -29,6 +29,43 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "journey-brian-tichy-new-drummer-2026",
+  "artist": "Journey",
+  "category": "Tours",
+  "announcedOn": "2026-12-10",
+  "title": "Journey name Brian Tichy as new drummer following Deen Castronovo’s departure",
+  "summary": "Brian Tichy is joining Journey as the band’s new drummer, replacing Deen Castronovo. Neal Schon revealed the appointment in a December 10, 2026, social-media comment, describing Tichy as an “amazing musician.”\n\nCastronovo announced his departure December 9 after stepping away from Journey’s November tour dates for personal health matters. Steve Toomey and Steve Murphy had helped the band finish its touring commitments. Tichy’s appointment establishes the replacement following that temporary coverage.\n\nTichy grew up in New Jersey and studied at Berklee College of Music in Boston. His career includes touring and recording work with Foreigner, Billy Idol, Whitesnake, Ozzy Osbourne, The Dead Daisies, Slash’s Snakepit, Glenn Hughes and Don Felder. Those credits span band memberships, touring assignments and recording sessions.\n\nHe played with Whitesnake from 2010 to 2013 and recorded Forevermore with the band. His Foreigner work includes several separate stints, while his years with Billy Idol also included songwriting. Remo’s artist biography identifies him as Idol’s writing partner from 2004 to 2009.\n\nTichy has worked beyond the drum kit as a guitarist, singer and songwriter. He fronted his own band BALL and formed Something Unto Nothing, also known as S.U.N., with Sass Jordan. He also founded Bonzo Bash, a series of tribute performances celebrating Led Zeppelin drummer John Bonham, and helped establish Randy Rhoads Remembered.\n\nJourney’s next scheduled concert is December 31 at The Chelsea at The Cosmopolitan in Las Vegas. Reports identify that show as Tichy’s likely debut; the appointment announcement does not separately confirm his first performance date.",
+  "photo": {
+    "src": "/images/news/brian-tichy-2006.jpg",
+    "width": 1361,
+    "height": 2048,
+    "alt": "Brian Tichy playing drums during a Billy Idol concert",
+    "caption": "Brian Tichy performing with Billy Idol on July 11, 2006. Archive photograph, not a Journey performance.",
+    "credit": "Charles Jischke",
+    "url": "https://commons.wikimedia.org/wiki/File:Brian-Tichy.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source": {
+    "name": "Ultimate Classic Rock · Neal Schon announces Journey’s new drummer",
+    "url": "https://ultimateclassicrock.com/neal-schon-journey-new-drummer/"
+  },
+  "references": [
+    {
+      "name": "Remo · Brian Tichy career biography",
+      "url": "https://remo.com/profile/brian-tichy"
+    },
+    {
+      "name": "Modern Drummer · Brian Tichy performance and recording credits",
+      "url": "https://www.moderndrummer.com/drummers/brian-tichy/"
+    },
+    {
+      "name": "Neal Schon · Original Facebook statement and comments",
+      "url": "https://www.facebook.com/NealSchonGuitar/posts/pfbid021Ndng3gmgXoV9VN62SZQeQSJVnryhpnnYhkv1V9pM9X6ghwXWPx44kfmFhBRfb4rl"
+    }
+  ]
+},
+{
   "id": "journey-deen-castronovo-departure-2026",
   "artist": "Journey",
   "category": "Tours",
