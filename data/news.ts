@@ -29,6 +29,39 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "deen-castronovo-remembering-2026",
+  "artist": "Deen Castronovo",
+  "category": "Remembering",
+  "announcedOn": "2026-12-13",
+  "title": "Deen Castronovo, longtime Journey drummer and vocalist, dies at 62",
+  "summary": "Deen Castronovo, the drummer and vocalist whose two periods with Journey spanned more than two decades, died December 12, 2026, at age 62. His family announced his death in a statement reported December 13 by Ultimate Classic Rock.\n\nScottsdale police told Arizona radio station KTAR that emergency crews responded to a medical emergency involving Castronovo at Scottsdale Stadium on Saturday night. He was taken to a hospital, where he was pronounced dead. Police reported no signs of foul play; an official cause of death had not been determined.\n\nCastronovo joined Journey in 1998, succeeding Steve Smith. He remained until 2015 and returned in 2021. Alongside his drumming, he sang lead and backing vocals, becoming a featured singer during the band’s concerts. His career also included work with Bad English, Hardline, Ozzy Osbourne and Steve Vai.\n\nHis death came three days after he announced that he was leaving Journey to focus on himself and his family. He had stepped away from the band’s November concerts for personal health matters. Neal Schon subsequently named Brian Tichy as Journey’s new drummer.\n\nThe family’s statement remembered Castronovo’s generosity, kindness and love for his family, friends and fans, and asked for privacy. No connection between his earlier health concerns and his death has been established in the cited reports.",
+  "photo": {
+    "src": "/images/news/deen-castronovo-user.jpeg",
+    "width": 387,
+    "height": 516,
+    "alt": "Deen Castronovo on stage holding drumsticks",
+    "caption": "Deen Castronovo. Image supplied by Scott Johnson."
+  },
+  "source": {
+    "name": "KTAR · Scottsdale police confirm death",
+    "url": "https://ktar.com/arizona-news/journey-drummer-deen-castronovo-dies"
+  },
+  "references": [
+    {
+      "name": "Ultimate Classic Rock · Family statement",
+      "url": "https://ultimateclassicrock.com/deen-castronovo-journey-dead/"
+    },
+    {
+      "name": "Earlier coverage · Castronovo announces departure",
+      "url": "https://www.theanalogreplay.com/news/journey-deen-castronovo-departure-2026"
+    },
+    {
+      "name": "Earlier coverage · Brian Tichy named Journey drummer",
+      "url": "https://www.theanalogreplay.com/news/journey-brian-tichy-new-drummer-2026"
+    }
+  ]
+},
+{
   "id": "journey-brian-tichy-new-drummer-2026",
   "artist": "Journey",
   "category": "Tours",
