@@ -29,6 +29,51 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "jagger-springsteen-irving-plaza-2026",
+  "artist": "Mick Jagger, Bruce Springsteen & Friends",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-13",
+  "dateLabel": "Reported",
+  "title": "Mick Jagger and Bruce Springsteen join all-star Irving Plaza concert",
+  "summary": "Mick Jagger and Bruce Springsteen performed “Beast of Burden” together at New York’s Irving Plaza on December 12, 2026. They were among the guests at a Smith & Watt Steakhouse concert led by producer and guitarist Andrew Watt and Red Hot Chili Peppers drummer Chad Smith.\n\nThe publicly ticketed show also featured Patti Smith, Michael Stipe, Trey Anastasio, Derek Trucks and Susan Tedeschi. Chanel Haynes and Charlotte Lawrence were among the singers who appeared during the evening.\n\nJagger performed “Gimme Shelter,” “Miss You,” “Beast of Burden” and “Sympathy for the Devil.” Haynes joined him on “Gimme Shelter,” while Springsteen took a verse of “Beast of Burden” and traded vocals with Jagger.\n\nStipe’s songs included Elvis Presley’s “Suspicious Minds,” U2’s “One” and R.E.M.’s “The One I Love.” Later, Patti Smith sang “Because the Night” with Springsteen, with Stipe also contributing vocals.\n\nSpringsteen followed with “Darkness on the Edge of Town,” “Born to Run,” “Dancing in the Dark” and “Tenth Avenue Freeze-Out.” Earlier performances included Anastasio singing Led Zeppelin’s “Good Times Bad Times” and joining Trucks and Tedeschi for the Allman Brothers Band’s “Whipping Post.”\n\nThe gathering brought together guest performers from several bands for a single club concert. Reports and audience footage are linked below; the photographs accompanying this article are archive images.",
+  "photo": {
+    "src": "/images/news/stones-jagger-2018.jpg",
+    "width": 5738,
+    "height": 3228,
+    "alt": "Mick Jagger singing onstage in London",
+    "caption": "Mick Jagger in London, May 22, 2018. Archive photograph, not the December 2026 Irving Plaza concert.",
+    "credit": "Raph_PH",
+    "url": "https://commons.wikimedia.org/wiki/File:Mick_Jagger_onstage_in_London,_22_May_2018_(40532922060).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "companionPhoto": {
+    "src": "/images/news/springsteen-seattle-2023.jpg",
+    "width": 4032,
+    "height": 3024,
+    "alt": "Bruce Springsteen performing in Seattle",
+    "caption": "Bruce Springsteen performing in Seattle in February 2023. Archive photograph, not the Irving Plaza concert.",
+    "credit": "Dharmabumstead",
+    "url": "https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_performs_in_Seattle,_27_February_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "source": {
+    "name": "Rolling Stone · Brian Hiatt’s concert report",
+    "url": "https://au.rollingstone.com/music/music-features/jagger-springsteen-stipe-anastasio-irving-plaza-watt-smith-104366/"
+  },
+  "references": [
+    {
+      "name": "Pitchfork · Guest performers and songs",
+      "url": "https://pitchfork.com/story/bruce-springsteen-mick-jagger-michael-stipe-and-patti-smith-play-nyc-show/"
+    },
+    {
+      "name": "Watch · Audience footage of Beast of Burden",
+      "url": "https://www.youtube.com/watch?v=7TLVYnJAvEk"
+    }
+  ]
+},
+{
   "id": "deen-castronovo-remembering-2026",
   "artist": "Deen Castronovo",
   "category": "Remembering",
