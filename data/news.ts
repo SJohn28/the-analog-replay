@@ -29,6 +29,35 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "lindsey-buckingham-secretly-canadian-2027",
+  "artist": "Lindsey Buckingham",
+  "category": "Releases",
+  "announcedOn": "2026-12-10",
+  "title": "Lindsey Buckingham signs with Secretly Canadian for 2027 solo album",
+  "summary": "Lindsey Buckingham has signed with independent label Secretly Canadian, which will release his next solo album in 2027. The label announced the partnership December 10, 2026.\n\nThe record’s title, tracklist and exact release date have not been announced. Secretly Canadian says further details will follow in the new year.\n\nBuckingham said the partnership reflects his interest in taking creative risks and continuing to develop as an artist. Secretly Group co-founder Chris Swanson welcomed the guitarist, songwriter and producer to the label.\n\nThe announcement adds a new solo release to Buckingham’s work outside Fleetwood Mac, a career that now spans more than four decades. The label also highlighted his recent appearance in Grand Theft Auto VI, where he voices radio host “The Buck” alongside Michael McDonald on V-Rock. His 1984 solo song “Go Insane” is included on the station.\n\nFor now, the confirmed album news is the label partnership and the 2027 release window. No new tour dates or Fleetwood Mac reunion were announced as part of the signing.",
+  "photo": {
+    "src": "/images/news/lindsey-buckingham-2018.jpg",
+    "width": 2834,
+    "height": 3503,
+    "alt": "Lindsey Buckingham singing and playing guitar onstage",
+    "caption": "Lindsey Buckingham performing in 2018. Archive photograph; cropped version supplied through Wikimedia Commons.",
+    "credit": "Raphael Pour-Hashemi",
+    "url": "https://commons.wikimedia.org/wiki/File:Lindsey_Buckingham_(cropped).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source": {
+    "name": "Secretly Canadian · Official December 10 announcement",
+    "url": "https://secretlycanadian.com/lindsey-buckingham-signs-to-secretly-canadian/"
+  },
+  "references": [
+    {
+      "name": "NME · Label signing and 2027 album report",
+      "url": "https://www.nme.com/news/music/lindsey-buckingham-signs-to-secretly-canadian-new-solo-album-in-2027-3978491"
+    }
+  ]
+},
+{
   "id": "jagger-springsteen-irving-plaza-2026",
   "artist": "Mick Jagger, Bruce Springsteen & Friends",
   "category": "Screen & Stage",
