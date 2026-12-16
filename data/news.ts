@@ -29,6 +29,167 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "judas-priest-us-spring-tour-2027",
+  "artist": "Judas Priest",
+  "category": "Tours",
+  "announcedOn": "2026-12-15",
+  "title": "Judas Priest announce 18-date U.S. tour with In This Moment",
+  "summary": "Judas Priest announced an 18-date U.S. headline tour on December 15, 2026. The Only The Strong Survive run opens April 29, 2027, at Boston’s MGM Music Hall at Fenway and ends May 30 at Fontainebleau Las Vegas.\n\nIn This Moment will support most shows. The announced exceptions are April 30 in Atlantic City, May 8 in Cherokee and May 28 in Reno. The complete headline schedule below identifies which concerts include the support band.\n\nJudas Priest also have festival appearances scheduled at Welcome to Rockville in Daytona Beach on May 7 and Boardwalk Rock in Ocean City on May 16. Those are separate from the 18 headline concerts.\n\nTicketmaster lists presales beginning December 16. Sale times and access requirements vary by event; follow the individual ticket listings for current details.",
+  "photo": {
+    "src": "/images/news/rob-halford-2018.jpg",
+    "width": 1333,
+    "height": 2011,
+    "alt": "Rob Halford singing during a Judas Priest concert",
+    "caption": "Rob Halford at The Warfield in San Francisco, April 19, 2018. Archive photograph; Commons cropped version.",
+    "credit": "Aaron Rubin",
+    "url": "https://commons.wikimedia.org/wiki/File:Rob_Halford_of_Judas_Priest.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-04-29",
+      "city": "Boston, MA",
+      "venue": "MGM Music Hall at Fenway · With In This Moment"
+    },
+    {
+      "date": "2027-04-30",
+      "city": "Atlantic City, NJ",
+      "venue": "Ovation Hall · No In This Moment"
+    },
+    {
+      "date": "2027-05-02",
+      "city": "Uncasville, CT",
+      "venue": "Mohegan Sun Arena · With In This Moment"
+    },
+    {
+      "date": "2027-05-04",
+      "city": "Youngstown, OH",
+      "venue": "Covelli Centre · With In This Moment"
+    },
+    {
+      "date": "2027-05-05",
+      "city": "Johnstown, PA",
+      "venue": "1st Summit Arena · With In This Moment"
+    },
+    {
+      "date": "2027-05-08",
+      "city": "Cherokee, NC",
+      "venue": "Harrah’s Cherokee Casino Resort Event Center · No In This Moment"
+    },
+    {
+      "date": "2027-05-10",
+      "city": "Maryland Heights, MO",
+      "venue": "Saint Louis Music Park · With In This Moment"
+    },
+    {
+      "date": "2027-05-11",
+      "city": "Cincinnati, OH",
+      "venue": "PNC Pavilion · With In This Moment"
+    },
+    {
+      "date": "2027-05-13",
+      "city": "Indianapolis, IN",
+      "venue": "Everwise Amphitheater at White River State Park · With In This Moment"
+    },
+    {
+      "date": "2027-05-15",
+      "city": "Charlotte, NC",
+      "venue": "Truliant Amphitheater · With In This Moment"
+    },
+    {
+      "date": "2027-05-18",
+      "city": "Pikeville, KY",
+      "venue": "Appalachian Wireless Arena · With In This Moment"
+    },
+    {
+      "date": "2027-05-19",
+      "city": "Saginaw, MI",
+      "venue": "Dow Event Center · With In This Moment"
+    },
+    {
+      "date": "2027-05-21",
+      "city": "Toledo, OH",
+      "venue": "Huntington Center · With In This Moment"
+    },
+    {
+      "date": "2027-05-23",
+      "city": "Moline, IL",
+      "venue": "Vibrant Arena · With In This Moment"
+    },
+    {
+      "date": "2027-05-25",
+      "city": "Waukee, IA",
+      "venue": "Vibrant Music Hall · With In This Moment"
+    },
+    {
+      "date": "2027-05-27",
+      "city": "West Valley City, UT",
+      "venue": "Maverik Center · With In This Moment"
+    },
+    {
+      "date": "2027-05-28",
+      "city": "Reno, NV",
+      "venue": "Reno Events Center · No In This Moment"
+    },
+    {
+      "date": "2027-05-30",
+      "city": "Las Vegas, NV",
+      "venue": "Fontainebleau Las Vegas · With In This Moment"
+    }
+  ],
+  "tourHeading": "2027 U.S. headline dates",
+  "tourCheckedOn": "2026-12-16",
+  "tourUrl": "https://www.ticketmaster.com/judas-priest-tickets/artist/807246",
+  "source": {
+    "name": "Pollstar · December 15 tour announcement",
+    "url": "https://news.pollstar.com/2026/12/15/judas-priest-maps-out-2027-us-tour/"
+  },
+  "references": [
+    {
+      "name": "Ticketmaster · Dates, venues and ticket sales",
+      "url": "https://www.ticketmaster.com/judas-priest-tickets/artist/807246"
+    },
+    {
+      "name": "Blabbermouth · Tour and support details",
+      "url": "https://blabbermouth.net/news/judas-priest-announces-spring-2027-u-s-tour-dates-with-in-this-moment"
+    }
+  ]
+},
+{
+  "id": "richie-sambora-frontiers-album-2027",
+  "artist": "Richie Sambora",
+  "category": "Releases",
+  "announcedOn": "2026-12-15",
+  "title": "Richie Sambora signs with Frontiers as he records new solo music",
+  "summary": "Richie Sambora has signed with Frontiers Music Srl and is working on new solo music with producer Bob Rock. The deal was announced December 15, 2026. An album title and exact release date have not been announced.\n\nThe former Bon Jovi guitarist is recording at Kitchen Table Studios, his home studio in Los Angeles. Musicians involved include Ray Parker Jr., drummer Abe Laboriel Jr., bassists James “Hutch” Hutchinson and Paul Bushnell, pianist Alan Chang, and keyboardists Adam Greenholtz and Zac Rae. Greenholtz is also engineering the sessions.\n\nSambora said he has been writing and recording extensively and described the material as personal and introspective. The project reunites him with Rock, whose earlier work with Bon Jovi includes New Jersey and Keep the Faith.\n\nSambora’s previous solo albums are Stranger in This Town (1991), Undiscovered Soul (1998) and Aftermath of the Lowdown (2012). A new solo album would be his first since the latter release.\n\nIn a separate December interview, Sambora discussed recording in the studio built into his kitchen and said Robby Krieger had contributed a guitar solo. Further release details are still to come.",
+  "photo": {
+    "src": "/images/news/richie-sambora-2009.jpg",
+    "width": 1488,
+    "height": 2245,
+    "alt": "Richie Sambora posing at the Tribeca Film Festival",
+    "caption": "Richie Sambora at the Tribeca Film Festival, April 29, 2009. Archive photograph.",
+    "credit": "David Shankbone",
+    "url": "https://commons.wikimedia.org/wiki/File:Richie_Sambora_at_the_2009_Tribeca_Film_Festival.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "source": {
+    "name": "Rock News · Frontiers signing and recording details",
+    "url": "https://www.rocknews.co.uk/richie-sambora-frontiers-signing/"
+  },
+  "references": [
+    {
+      "name": "Consequence · New record deal and studio sessions",
+      "url": "https://concerts.consequence.net/articles/richie-sambora-record-deal"
+    },
+    {
+      "name": "MusicRadar · Home studio and Robby Krieger contribution",
+      "url": "https://www.musicradar.com/artists/guitarists/when-we-would-work-at-capitol-records-i-would-put-a-shirt-and-tie-on-every-day-now-i-like-to-work-in-my-house-richie-sambora-extols-the-virtues-of-recording-an-album-in-his-kitchen"
+    }
+  ]
+},
+{
   "id": "lindsey-buckingham-secretly-canadian-2027",
   "artist": "Lindsey Buckingham",
   "category": "Releases",
