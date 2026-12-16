@@ -29,6 +29,40 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "billy-joel-fau-appearance-2026",
+  "artist": "Billy Joel",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-15",
+  "dateLabel": "Reported",
+  "title": "Billy Joel performs classics during rare Florida Atlantic University appearance",
+  "summary": "Billy Joel returned to the piano during a student event at Florida Atlantic University in Boca Raton on December 14, 2026. Billed as An Evening of Questions & Answers…And a Little Music, the gathering combined a career discussion with song excerpts.\n\nSiriusXM host Lou Simon moderated the event for currently enrolled FAU students. Joel played portions of “Uptown Girl,” “Just the Way You Are,” “Scenes from an Italian Restaurant,” “The Stranger” and “Movin’ Out (Anthony’s Song).”\n\nHe also accompanied a student singing “Vienna” from the audience, then closed with a shortened performance of “New York State of Mind.” Reports and performance clips are linked below.\n\nThe university appearance was Joel’s first formally scheduled event since he canceled his concert dates in 2025 after announcing a diagnosis of normal pressure hydrocephalus. He had already made a surprise two-song appearance with the Turnstiles tribute band in Wellington, Florida, in January 2026.\n\nThe FAU event marked a limited return to performing in front of an audience. It did not include an announcement of a new concert tour.",
+  "photo": {
+    "src": "/images/news/billy-joel-2016.jpg",
+    "width": 2050,
+    "height": 1539,
+    "alt": "Billy Joel performing at the piano at Madison Square Garden",
+    "caption": "Billy Joel at Madison Square Garden, April 15, 2016. Archive photograph, not the December 2026 FAU event.",
+    "credit": "slgckgc",
+    "url": "https://commons.wikimedia.org/wiki/File:BillyJoel2016MSG.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source": {
+    "name": "JamBase · FAU appearance and performance videos",
+    "url": "https://www.jambase.com/article/billy-joel-fau-performance-videos"
+  },
+  "references": [
+    {
+      "name": "Rolling Stone · Rare Florida performance",
+      "url": "https://au.rollingstone.com/music/music-news/billy-joel-rare-performance-florida-atlantic-university-104440/"
+    },
+    {
+      "name": "Entertainment Tonight · Video report",
+      "url": "https://www.youtube.com/watch?v=6nyiY0UKFfo"
+    }
+  ]
+},
+{
   "id": "judas-priest-us-spring-tour-2027",
   "artist": "Judas Priest",
   "category": "Tours",
