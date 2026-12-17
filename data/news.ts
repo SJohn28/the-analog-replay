@@ -29,6 +29,43 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "this-day-rock-history-december-17",
+  "artist": "This Day in Rock History",
+  "category": "Releases",
+  "announcedOn": "2026-12-17",
+  "title": "This Day in Rock History: December 17",
+  "summary": "December 17 marks the birthdays of two familiar voices in classic rock: Paul Rodgers, born in 1949, and R.E.M. bassist and vocalist Mike Mills, born in 1958. Rodgers turns 77 today, while Mills turns 68.\n\nOn December 17, 1963, Washington, D.C., disc jockey Carroll James played The Beatles’ “I Want to Hold Your Hand” on WWDC. Teenager Marsha Albert had asked the station to play the group after seeing a television report about them. The broadcast helped build demand ahead of the single’s U.S. release on December 26.\n\nDecember 1962 also brought Bob Dylan’s first visit to Britain, where he became involved with London’s folk scene and worked on the BBC play Madhouse on Castle Street. Accounts differ on his exact arrival date, with December 17 and 18 both cited.",
+  "photo": {
+    "src": "/images/news/beatles-press-conference-1965.jpg",
+    "width": 585,
+    "height": 418,
+    "alt": "The Beatles seated at a press conference in 1965",
+    "caption": "The Beatles in Minnesota, August 21, 1965. Archive image, not the December 1963 WWDC broadcast. Commons version previously cropped and color-corrected.",
+    "credit": "Minnesota Historical Society",
+    "url": "https://commons.wikimedia.org/wiki/File:Beatles_press_conference_1965.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source": {
+    "name": "Ohio State Origins · I Want to Hold Your Hand history",
+    "url": "https://origins.osu.edu/read/i-want-hold-your-hand"
+  },
+  "references": [
+    {
+      "name": "Associated Press · December 17 birthdays",
+      "url": "https://apnews.com/article/337c915a7f0da189d957a9c19c0ea155"
+    },
+    {
+      "name": "Princeton Alumni Weekly · Carroll James and the Beatles broadcast",
+      "url": "https://paw.princeton.edu/article/how-cj-dj-gave-beatles-their-big-break-america"
+    },
+    {
+      "name": "Tudor Jones · Bob Dylan and the British Sixties",
+      "url": "https://www.perlego.com/book/1595794/bob-dylan-and-the-british-sixties-a-cultural-history-pdf"
+    }
+  ]
+},
+{
   "id": "billy-joel-fau-appearance-2026",
   "artist": "Billy Joel",
   "category": "Screen & Stage",
