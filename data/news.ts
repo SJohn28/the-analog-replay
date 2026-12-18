@@ -29,6 +29,73 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "joan-jett-vegas-june-2027",
+  "artist": "Joan Jett & the Blackhearts",
+  "category": "Tours",
+  "announcedOn": "2026-12-14",
+  "title": "Joan Jett and the Blackhearts return to Las Vegas for five June shows",
+  "summary": "Joan Jett and the Blackhearts will return to House of Blues Las Vegas at Mandalay Bay for five concerts in June 2027. Announced December 14, the residency is scheduled for June 11, 12, 16, 18 and 19.\n\nThe venue lists an 8:30 p.m. start for every show. Doors open at 7:30 p.m., and admission is restricted to guests 18 and older with valid photo identification.\n\nGeneral ticket sales begin December 18, 2026, at 10 a.m. Pacific, or 1 p.m. Eastern. Tickets are available through the venue and Ticketmaster. Citi and artist presales preceded the public sale.\n\nThe new engagement follows the band’s earlier House of Blues residencies in June 2025 and February 2026. The five dates continue a series of Las Vegas appearances by Jett and her longtime band.\n\nJett first became known with The Runaways before establishing her solo career and The Blackhearts. Joan Jett and the Blackhearts were inducted into the Rock & Roll Hall of Fame in 2015. Their catalog includes “I Love Rock ’n Roll,” “I Hate Myself for Loving You” and “Crimson and Clover.”",
+  "photo": {
+    "src": "/images/news/joan-jett-2010.jpg",
+    "width": 1632,
+    "height": 1224,
+    "alt": "Joan Jett singing and playing guitar on stage",
+    "caption": "Joan Jett at the Sonoma-Marin Fairgrounds in Petaluma, California, June 25, 2010. Archive photograph.",
+    "credit": "Curtis Guy Stankalis",
+    "url": "https://commons.wikimedia.org/wiki/File:Joan_Jett.jpg",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-06-11",
+      "city": "Las Vegas, NV",
+      "venue": "House of Blues at Mandalay Bay · Show: 8:30 p.m."
+    },
+    {
+      "date": "2027-06-12",
+      "city": "Las Vegas, NV",
+      "venue": "House of Blues at Mandalay Bay · Show: 8:30 p.m."
+    },
+    {
+      "date": "2027-06-16",
+      "city": "Las Vegas, NV",
+      "venue": "House of Blues at Mandalay Bay · Show: 8:30 p.m."
+    },
+    {
+      "date": "2027-06-18",
+      "city": "Las Vegas, NV",
+      "venue": "House of Blues at Mandalay Bay · Show: 8:30 p.m."
+    },
+    {
+      "date": "2027-06-19",
+      "city": "Las Vegas, NV",
+      "venue": "House of Blues at Mandalay Bay · Show: 8:30 p.m."
+    }
+  ],
+  "tourHeading": "June 2027 Las Vegas dates",
+  "tourCheckedOn": "2026-12-18",
+  "tourUrl": "https://mandalaybay.mgmresorts.com/en/entertainment/joan-jett.html",
+  "source": {
+    "name": "Mandalay Bay · Official dates and show times",
+    "url": "https://mandalaybay.mgmresorts.com/en/entertainment/joan-jett.html"
+  },
+  "references": [
+    {
+      "name": "FOX5 Las Vegas · December 14 announcement and ticket sales",
+      "url": "https://www.fox5vegas.com/2026/12/14/joan-jett-blackhearts-return-house-blues-las-vegas/"
+    },
+    {
+      "name": "Visit Las Vegas · Doors, show time and age requirement",
+      "url": "https://www.visitlasvegas.com/event/joan-jett-%26-the-blackhearts/tm_1avjz_bgkntvjvy/"
+    },
+    {
+      "name": "Consequence · Previous residency dates",
+      "url": "https://concerts.consequence.net/articles/joan-jett-and-the-blackhearts-2027-las-vegas-residency"
+    }
+  ]
+},
+{
   "id": "this-day-rock-history-december-17",
   "artist": "This Day in Rock History",
   "category": "Releases",
