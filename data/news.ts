@@ -29,6 +29,97 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "michael-stipe-charge-preview-2026",
+  "artist": "Michael Stipe",
+  "category": "Releases",
+  "announcedOn": "2026-12-18",
+  "title": "Michael Stipe previews “I’m The Charge” and revises New Year’s Eve release plans",
+  "summary": "Michael Stipe has shared a preview of “I’m The Charge” as work continues on his debut solo album. His updated official website features footage of the former R.E.M. singer recording vocals at Electric Lady Studios in New York. R.E.M.HQ announced the site’s launch on December 18.\n\nStipe says he is adding material and working with several producers and guest musicians. He also says new music will no longer arrive on New Year’s Eve, revising the plan he had discussed in recent interviews. The preview is an excerpt, rather than a full single release.\n\nThe website credits Electric Lady engineer Dani Perez on another snippet of the song. Stipe describes the site as a central place to share news directly with listeners, alongside his existing social accounts.\n\nHe had previously discussed a May 2027 album release. The new update does not announce a replacement date for the single or confirm a final album schedule.\n\nStipe’s earlier solo releases include “Your Capricious Soul” in 2019 and “Drive to the Ocean” in 2020. The forthcoming record will be his first full-length solo album.",
+  "photo": {
+    "src": "/images/news/michael-stipe-bilbao-2008.jpg",
+    "width": 2008,
+    "height": 1279,
+    "alt": "Michael Stipe singing into a microphone during an R.E.M. concert",
+    "caption": "Michael Stipe performing with R.E.M. at Bilbao BBK Live, Spain, July 5, 2008. Archive photograph; image unchanged.",
+    "credit": "Alberto Cabello",
+    "url": "https://commons.wikimedia.org/wiki/File:Michael_Stipe_with_R.E.M.,_2008A.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "source": {
+    "name": "R.E.M.HQ · Michael’s December 18 website announcement",
+    "url": "https://remhq.com/news/michael-launches-website/"
+  },
+  "references": [
+    {
+      "name": "Michael Stipe · Official website and studio previews",
+      "url": "https://michaelstipe.com/"
+    },
+    {
+      "name": "NME · Song preview and revised release plans",
+      "url": "https://www.nme.com/news/music/michael-stipe-previews-new-song-im-the-charge-as-r-e-m-icon-launches-website-for-debut-solo-album-3979246"
+    }
+  ]
+},
+{
+  "id": "pat-vegas-remembering-2026",
+  "artist": "Pat Vegas / Redbone",
+  "category": "Remembering",
+  "announcedOn": "2026-12-18",
+  "title": "Pat Vegas, Redbone co-founder and bassist, dies at 85",
+  "summary": "Pat Vegas, the bassist, vocalist and co-founder of Redbone, died December 17 at age 85. The Native American Music Awards & Association announced his passing in a December 18 remembrance. Fellow founding member Pete DePoe also confirmed the news in a tribute.\n\nVegas and his brother, guitarist Lolly Vegas, formed Redbone with Tony Bellamy and DePoe in 1969. Pat brought Yaqui, Shoshone and Mexican-American heritage to a group that made Indigenous identity a visible part of its recordings and performances.\n\nRedbone’s biggest U.S. hit, “Come and Get Your Love,” reached No. 5 on the Billboard Hot 100 in 1974. Their catalog also includes “The Witch Queen of New Orleans,” “Maggie” and “We Were All Wounded at Wounded Knee.”\n\nBefore Redbone, the Vegas brothers worked together in the Los Angeles music scene, recording as Pat & Lolly Vegas and The Avantis. Redbone later brought its mixture of rock, funk and R&B to a national audience through records and television appearances, including The Midnight Special.\n\n“Come and Get Your Love” reached another generation through its appearance in the 2014 film Guardians of the Galaxy. Vegas also appeared in the 2017 documentary Rumble: The Indians Who Rocked the World, which examined Indigenous musicians’ contributions to popular music.",
+  "photo": {
+    "src": "/images/news/pat-vegas-2018.jpg",
+    "width": 3200,
+    "height": 2400,
+    "alt": "Redbone co-founder Pat Vegas at a Los Angeles City Hall event",
+    "caption": "Pat Vegas at Los Angeles City Hall, September 10, 2018, during a preview of the city’s first Indigenous Peoples Day. Archive photograph; image unchanged.",
+    "credit": "Luke Harold",
+    "url": "https://commons.wikimedia.org/wiki/File:Pat_Vegas_at_L.A._prepares_for_its_first_Indigenous_Peoples_Day.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source": {
+    "name": "Native American Music Awards · December 18 remembrance",
+    "url": "https://www.indigenousnetwork.org/post/native-american-music-awards-mourns-the-passing-of-pat-vegas-of-redbone"
+  },
+  "references": [
+    {
+      "name": "ICT · Obituary and career history",
+      "url": "https://ictnews.org/obituaries/pat-vegas-of-redbone-dies-at-85/"
+    }
+  ]
+},
+{
+  "id": "scorpions-wind-change-us-film-2027",
+  "artist": "Scorpions",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-17",
+  "title": "Scorpions’ Wind of Change biopic sets March 5 U.S. theatrical opening",
+  "summary": "Wind of Change, the feature film about Scorpions, will open in U.S. theaters on March 5, 2027. The band confirmed the date and shared a new teaser on December 17. Roadside Attractions is handling the North American theatrical release.\n\nDirected by Alex Ranarivelo, the film dramatizes the band’s career and its efforts to take its music across the divisions of the Cold War. It is a biographical drama with actors portraying the musicians.\n\nAlexander Dreymon plays guitarist Rudolf Schenker, Ludwig Trepte plays singer Klaus Meine, and Ed Speleers portrays guitarist Matthias Jabs. Luke Brandon Field plays drummer Herman Rarebell. Dominic West appears as manager Doc McGhee, while David Kross plays Andrej, an imprisoned friend living on the other side of the Berlin Wall.\n\nThe story centers on the lineup that helped establish Scorpions internationally. The soundtrack includes “Rock You Like a Hurricane” and “Still Loving You,” alongside “Wind of Change,” the song that gives the film its title.\n\nThe U.S. opening follows the film’s planned January 2027 theatrical release in Germany. Fans can watch the U.S. teaser through the band’s official announcement.",
+  "photo": {
+    "src": "/images/news/scorpions-barcelona-2015.jpg",
+    "width": 934,
+    "height": 494,
+    "alt": "Scorpions performing together on a red-lit concert stage",
+    "caption": "Scorpions at Rock Fest Barcelona, July 23, 2015. Archive photograph of the band, not a scene from the film; image unchanged.",
+    "credit": "dr_zoidberg",
+    "url": "https://commons.wikimedia.org/wiki/File:Scorpions_2015.jpg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "source": {
+    "name": "Scorpions · Official December 17 announcement and teaser",
+    "url": "https://www.the-scorpions.com/wind-of-change-official-teaser-in-u-s-theaters-march-5th/"
+  },
+  "references": [
+    {
+      "name": "Blabbermouth · U.S. distributor and release details",
+      "url": "https://blabbermouth.net/news/scorpions-biopic-wind-of-change-gets-march-5-2027-u-s-theatrical-release-date-official-teaser-trailer-available"
+    }
+  ]
+},
+{
   "id": "joan-jett-vegas-june-2027",
   "artist": "Joan Jett & the Blackhearts",
   "category": "Tours",
