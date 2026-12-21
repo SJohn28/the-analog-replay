@@ -29,6 +29,61 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "frankie-valli-remembering-2026",
+  "artist": "Frankie Valli / The Four Seasons",
+  "category": "Remembering",
+  "announcedOn": "2026-12-20",
+  "title": "Frankie Valli, Four Seasons frontman and Jersey Boys inspiration, dies at 92",
+  "summary": "Frankie Valli, the lead singer of The Four Seasons whose recordings included “Sherry,” “Big Girls Don’t Cry” and “Walk Like a Man,” has died at 92. His family and The Four Seasons Organization announced his death on December 20.\n\nThe announcement followed his hospitalization in Los Angeles earlier in December. The family did not provide a cause of death. Valli had canceled the remaining dates of his 2026 farewell tour in May to concentrate on his health.\n\nThe Four Seasons became one of the most successful American vocal groups of the 1960s. Valli’s falsetto was central to their sound, while his solo career brought recordings including “Can’t Take My Eyes Off You.” The group returned to the charts in the 1970s with “Who Loves You” and “December, 1963 (Oh, What a Night).”\n\nThe Four Seasons were inducted into the Rock & Roll Hall of Fame in 1990. Their rise from New Jersey to international success later became the subject of Jersey Boys, which opened on Broadway in 2005.\n\nValli continued performing for decades, launching The Last Encores farewell tour in 2023.",
+  "photo": {
+    "src": "/images/news/frankie-valli-2025.jpg",
+    "width": 3000,
+    "height": 4000,
+    "alt": "Frankie Valli performing onstage at Westbury Music Fair",
+    "caption": "Frankie Valli at Westbury Music Fair, August 23, 2025. Archive photograph; image unchanged.",
+    "credit": "Beethoven1083",
+    "url": "https://commons.wikimedia.org/wiki/File:FrankieValliWestbury2025.jpg",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "source": {
+    "name": "NBC Los Angeles / Associated Press · Family announcement and career history",
+    "url": "https://www.nbclosangeles.com/news/local/four-seasons-singer-frankie-valli-dies/3985004/"
+  },
+  "references": [
+    {
+      "name": "Associated Press · Frankie Valli remembrance",
+      "url": "https://apnews.com/article/244894932d3d7a257e99e58f7b7415e8"
+    }
+  ]
+},
+{
+  "id": "rush-sphere-production-update-2026",
+  "artist": "Rush",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-20",
+  "dateLabel": "Reported",
+  "title": "Geddy Lee says 18 companies are creating visuals for Rush’s Sphere shows",
+  "summary": "Rush are working with 18 companies around the world on visuals for their 2027 residency at Sphere in Las Vegas, according to Geddy Lee. The singer and bassist discussed the production in a CBC News interview reported by Ultimate Classic Rock on December 20.\n\nLee said preparations involve meetings almost every day as the band adapts its presentation to Sphere’s wraparound screen. Rush have long used animation, lighting and filmed material in concert, and the residency requires the team to rethink that material for a much larger display.\n\nThe update concerns production work rather than a new set of concert dates. Rush’s Elevate From The Norm residency is scheduled to run from May 21 through July 3, 2027. Lee, guitarist Alex Lifeson and drummer Anika Nilles took part in the interview.\n\nLee also addressed the possibility of releasing a live album from the band’s return to touring. He said no decision had been made and that the group wanted to play the concerts first.\n\nThe production comments offer a closer look at preparations for the residency, following the band’s earlier announcements of the Las Vegas engagement and additional dates.",
+  "photo": {
+    "src": "/images/news/rush-sphere-2027.jpeg",
+    "width": 631,
+    "height": 721,
+    "alt": "Original Rush Elevate From The Norm Sphere Las Vegas announcement graphic",
+    "caption": "Original announcement graphic supplied by Scott Johnson. It lists the first five May shows; the residency has since expanded. This is not a preview of the new screen visuals."
+  },
+  "source": {
+    "name": "Ultimate Classic Rock · December 20 production update",
+    "url": "https://ultimateclassicrock.com/rush-sphere-visuals/"
+  },
+  "references": [
+    {
+      "name": "Loudwire · Geddy Lee’s CBC interview comments",
+      "url": "https://loudwire.com/geddy-lee-companies-huge-production-rush-2027-sphere-shows/"
+    }
+  ]
+},
+{
   "id": "michael-stipe-charge-preview-2026",
   "artist": "Michael Stipe",
   "category": "Releases",
