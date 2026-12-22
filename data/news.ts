@@ -29,6 +29,40 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "joe-cocker-12-years-remembering-2026",
+  "artist": "Joe Cocker",
+  "category": "Remembering",
+  "announcedOn": "2026-12-22",
+  "dateLabel": "Remembering",
+  "title": "Remembering Joe Cocker, twelve years after his death",
+  "summary": "Joe Cocker died on December 22, 2014, at age 70 after a battle with lung cancer. Today marks twelve years since his death.\n\nBorn John Robert Cocker in Sheffield, England, on May 20, 1944, he built his early career singing in local clubs before reaching a wider audience with his 1968 recording of The Beatles’ “With a Little Help from My Friends.” His performance of the song at Woodstock in August 1969 became one of the festival’s best-known moments.\n\nIn 1970, Cocker toured with the large ensemble assembled by Leon Russell for Mad Dogs & Englishmen. The tour produced a live album and concert film, documenting performances of songs including “The Letter.”\n\nHis later recordings included “You Are So Beautiful” and “Up Where We Belong,” his duet with Jennifer Warnes from the 1982 film An Officer and a Gentleman. The duet earned the singers the 1983 Grammy for Best Pop Performance by a Duo or Group with Vocal.\n\nCocker received an OBE in 2007 for his contribution to music. He was inducted into the Rock & Roll Hall of Fame in 2025, with Bryan Adams delivering the induction speech and an ensemble of musicians performing a tribute.\n\nFrom “Feelin’ Alright” to “With a Little Help from My Friends,” his recordings remain a record of a career built largely on interpreting songs written by others.",
+  "photo": {
+    "src": "/images/news/joe-cocker-remembrance-2026.png",
+    "width": 1122,
+    "height": 1402,
+    "alt": "Joe Cocker remembrance graphic with The Analog Replay logo and December 22, 2014 date",
+    "caption": "Remembrance graphic supplied by Scott Johnson and updated with The Analog Replay logo. Archive photograph; photographer and original quote source not identified."
+  },
+  "source": {
+    "name": "ITV News · Sony Music’s December 22, 2014 statement",
+    "url": "https://www.itv.com/news/update/2014-12-22/official-statement-on-joe-cockers-passing/"
+  },
+  "references": [
+    {
+      "name": "Recording Academy · Career and Grammy remembrance",
+      "url": "https://www.grammy.com/news/joe-cocker-dies/"
+    },
+    {
+      "name": "Rock & Roll Hall of Fame · Joe Cocker",
+      "url": "https://rockhall.com/inductees/joe-cocker/"
+    },
+    {
+      "name": "AllMusic · Career biography",
+      "url": "https://www.allmusic.com/artist/joe-cocker-mn0000149515/biography"
+    }
+  ]
+},
+{
   "id": "steve-winwood-january-shows-2027",
   "artist": "Steve Winwood",
   "category": "Tours",
