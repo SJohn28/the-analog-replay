@@ -29,6 +29,50 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "steve-winwood-january-shows-2027",
+  "artist": "Steve Winwood",
+  "category": "Tours",
+  "announcedOn": "2026-12-21",
+  "dateLabel": "Reported",
+  "title": "Steve Winwood sets two January California concerts, with John Waite joining in Lincoln",
+  "summary": "Steve Winwood has scheduled two California concerts for January 2027, his first announced shows of the new year. The dates were reported December 21 and are listed by Ticketmaster.\n\nHe will perform at Yaamava Theater in Highland on Wednesday, January 20, beginning at 8 p.m. His second concert is Saturday, January 23, at The Venue at Thunder Valley Casino Resort in Lincoln, with a 7:30 p.m. start. Both times are Pacific.\n\nJohn Waite is the special guest for the Lincoln concert. The Highland listing names Winwood alone. Tickets are available through the linked listings.\n\nWinwood first became known with the Spencer Davis Group before joining Traffic and Blind Faith. His solo career began with his self-titled 1977 album. His recordings include “Gimme Some Lovin’,” “Dear Mr. Fantasy,” “Can’t Find My Way Home,” “While You See a Chance,” “Higher Love” and “Roll With It.”\n\nThe January bookings follow his September 2026 concerts. A longer 2027 tour itinerary has not been announced as part of this update.",
+  "photo": {
+    "src": "/images/news/steve-winwood-2009.jpg",
+    "width": 3456,
+    "height": 2304,
+    "alt": "Steve Winwood singing and playing keyboards at Cropredy Festival",
+    "caption": "Steve Winwood at Cropredy Festival, August 13, 2009. Archive photograph; image unchanged.",
+    "credit": "Brian Marks",
+    "url": "https://commons.wikimedia.org/wiki/File:Steve-Winwood2.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "tourDates": [
+    {
+      "date": "2027-01-20",
+      "city": "Highland, CA",
+      "venue": "Yaamava Theater · 8 p.m. Pacific"
+    },
+    {
+      "date": "2027-01-23",
+      "city": "Lincoln, CA",
+      "venue": "The Venue at Thunder Valley Casino Resort · 7:30 p.m. Pacific · Special guest John Waite"
+    }
+  ],
+  "tourCheckedOn": "2026-12-22",
+  "tourUrl": "https://www.ticketmaster.com/artist/736476?global=true&tt_scene=anchor_view",
+  "source": {
+    "name": "Ultimate Classic Rock · December 21 reporting",
+    "url": "https://ultimateclassicrock.com/steve-winwood-first-2027-shows/"
+  },
+  "references": [
+    {
+      "name": "Ticketmaster · Dates, show times and lineup",
+      "url": "https://www.ticketmaster.com/artist/736476?global=true&tt_scene=anchor_view"
+    }
+  ]
+},
+{
   "id": "frankie-valli-remembering-2026",
   "artist": "Frankie Valli / The Four Seasons",
   "category": "Remembering",
