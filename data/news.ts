@@ -29,6 +29,39 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "ann-wilson-in-my-voice-free-youtube-2026",
+  "artist": "Ann Wilson",
+  "category": "Screen & Stage",
+  "announcedOn": "2026-12-21",
+  "title": "Ann Wilson’s In My Voice documentary is now free to watch on YouTube",
+  "summary": "Ann Wilson has made her documentary In My Voice available to watch free on her official YouTube channel. The complete film was uploaded December 21, 2026, following its earlier release on paid digital platforms.\n\nDirected by Barbara Hall, the 77-minute film follows Wilson from her childhood through her career as the lead singer of Heart. Wilson tells her own story alongside interviews with family, friends, bandmates and other musicians.\n\nThe documentary uses home movies, photographs, journals and previously unseen footage from Wilson’s personal archive. Interviewees include Paul Stanley, Jerry Cantrell and Chappell Roan.\n\nIn My Voice premiered in Seattle in May before arriving on Amazon and Apple in November. The new YouTube upload gives fans another way to see the film without renting or buying it. Wilson’s official documentary page now links to the free stream alongside the paid options.\n\nWatch the complete documentary through the official YouTube link below.",
+  "photo": {
+    "src": "/images/news/ann-wilson-walk-of-fame-2012.jpg",
+    "width": 631,
+    "height": 794,
+    "alt": "Ann Wilson at Heart’s Hollywood Walk of Fame ceremony",
+    "caption": "Ann Wilson at Heart’s Hollywood Walk of Fame ceremony on September 25, 2012. Archive photograph.",
+    "credit": "Angela George",
+    "url": "https://commons.wikimedia.org/wiki/File:AnnWilsonHWOFSept2012.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source": {
+    "name": "Ann Wilson · Watch the complete documentary free on YouTube",
+    "url": "https://www.youtube.com/watch?v=g7LxVeUV4Hg"
+  },
+  "references": [
+    {
+      "name": "Ann Wilson · Official documentary page",
+      "url": "https://annwilson.com/pages/in-my-voice"
+    },
+    {
+      "name": "Classic Rock · December 22 free-streaming report",
+      "url": "https://www.loudersound.com/bands-artists/ann-wilson-in-my-voice-documentary-youtube"
+    }
+  ]
+},
+{
   "id": "joe-cocker-12-years-remembering-2026",
   "artist": "Joe Cocker",
   "category": "Remembering",
