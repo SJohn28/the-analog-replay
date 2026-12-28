@@ -29,6 +29,40 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "norbert-putnam-remembering-2026",
+  "artist": "Norbert Putnam",
+  "category": "Remembering",
+  "announcedOn": "2026-12-24",
+  "dateLabel": "Death announced",
+  "title": "Remembering Norbert Putnam, the bassist and producer behind decades of hit records",
+  "summary": "Norbert Putnam, the session bassist and record producer whose work connected Muscle Shoals, Nashville and some of the biggest records of the 1970s, has died at 84. The Country Music Hall of Fame and Museum announced his death December 24. The announcement did not provide a cause of death.\n\nPutnam played in the original Muscle Shoals rhythm section alongside keyboardist David Briggs and drummer Jerry Carrigan. He later moved to Nashville, becoming a regular presence in recording studios and a favored bassist for Elvis Presley.\n\nHe played on more than 120 Presley recordings. That work was largely in the studio: Putnam was not a member of Presley’s touring band during the singer’s lifetime. His other session credits included Willie Nelson, Waylon Jennings and Dolly Parton.\n\nPutnam also built a second career as a producer. He produced Jimmy Buffett’s “Margaritaville” and worked on Dan Fogelberg’s Home Free and Nether Lands. His production work with Joan Baez was another part of a career that crossed rock, folk, country and pop.\n\nHis legacy reaches beyond the artists whose names appeared on record covers. As both a bassist and producer, Putnam helped shape recordings that became central to those artists’ careers, moving from the studio rhythm section to overseeing the sessions themselves.",
+  "photo": {
+    "src": "/images/news/norbert-putnam-2014.png",
+    "width": 1780,
+    "height": 2440,
+    "alt": "Norbert Putnam wearing glasses and a dark jacket",
+    "caption": "Norbert Putnam in January 2014. Archive portrait; image unchanged.",
+    "credit": "Composermusic",
+    "url": "https://commons.wikimedia.org/wiki/File:Norbert_Putnam.png",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source": {
+    "name": "Rolling Stone · Museum announcement and career remembrance",
+    "url": "https://au.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit"
+  },
+  "references": [
+    {
+      "name": "Guitar World · Session work and production credits",
+      "url": "https://www.guitarworld.com/artists/bassists/norbert-putnam-elvis-presley-session-bassist-dies"
+    },
+    {
+      "name": "Variety via Yahoo · Recording career and Dan Fogelberg",
+      "url": "https://malaysia.news.yahoo.com/norbert-putnam-bassist-elvis-presley-210451014.html"
+    }
+  ]
+},
+{
   "id": "ann-wilson-in-my-voice-free-youtube-2026",
   "artist": "Ann Wilson",
   "category": "Screen & Stage",
