@@ -29,6 +29,45 @@ export type NewsItem = {
 // not the date of the performance or release. Keep newest announcements first.
 export const news: NewsItem[] = [
 {
+  "id": "megadeth-boot-camp-2027",
+  "artist": "Megadeth",
+  "category": "Tours",
+  "announcedOn": "2026-12-28",
+  "dateLabel": "Reported",
+  "title": "Megadeth bring Boot Camp back for two days at Rock Lititz",
+  "summary": "Megadeth will hold Boot Camp on February 4–5, 2027, at Mickey’s Black Box on the Rock Lititz campus in Lititz, Pennsylvania. Eddie Trunk will host both days of the fan event.\n\nDave Mustaine, Teemu Mäntysaari, James LoMenzo and Dirk Verbeuren are scheduled to take part in clinics, interviews and a full-band question-and-answer session. The package also includes an individual photo with the band.\n\nThursday’s schedule pairs a guitar clinic with Mustaine and Mäntysaari and a rhythm-section clinic with Verbeuren and LoMenzo. An acoustic performance closes the first night.\n\nFriday includes a band-history discussion with Trunk, fan questions and an electric concert. Megadeth say the closing performance will introduce the new stage and production being prepared for their farewell tour.\n\nPasses and the current schedule are available through the band’s official Boot Camp page. Fans should review the package details there before booking travel. The event follows the first Megadeth Boot Camp, held in 2017.",
+  "photo": {
+    "src": "/images/news/megadeth-wacken-2017.jpg",
+    "width": 1400,
+    "height": 931,
+    "alt": "Megadeth at Wacken Open Air on August 4, 2017.",
+    "caption": "Megadeth at Wacken Open Air, August 4, 2017. Archive photograph of the lineup of that period, not the 2027 Boot Camp lineup. Resized for display.",
+    "credit": "Markus Felix / PushingPixels",
+    "url": "https://commons.wikimedia.org/wiki/File:20170804_Wacken_Wacken_Open_Air_Megadeth_0073.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "source": {
+    "name": "Megadeth · Official Boot Camp schedule and passes",
+    "url": "https://www.megadeth.com/pages/boot-camp"
+  },
+  "tourDates": [
+    {
+      "date": "2027-02-04",
+      "city": "Lititz, PA",
+      "venue": "Mickey’s Black Box, Rock Lititz · Clinics and acoustic performance"
+    },
+    {
+      "date": "2027-02-05",
+      "city": "Lititz, PA",
+      "venue": "Mickey’s Black Box, Rock Lititz · Q&A and electric performance"
+    }
+  ],
+  "tourCheckedOn": "2026-12-29",
+  "tourUrl": "https://www.megadeth.com/pages/boot-camp",
+  "tourHeading": "Boot Camp schedule"
+},
+{
   "id": "norbert-putnam-remembering-2026",
   "artist": "Norbert Putnam",
   "category": "Remembering",
